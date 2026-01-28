@@ -1,0 +1,9 @@
+google-adk==1.23.0
+litellm
+pymongo==4.9.1
+dnspython==2.7.0
+pandas==2.2.3
+python-dotenv==1.0.1
+sentence-transformers
+notebook
+ipykernel
